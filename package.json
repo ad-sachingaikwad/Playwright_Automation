@@ -1,0 +1,20 @@
+{
+  "name": "playwrite_automation",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test tests/WebAPIPart1.spec.js --headed",
+    "webTests": "npx playwright test --grep @web --headed",
+    "APItests": "npx playwright test --grep @API --headed",
+    "SafariNewConfig" : "npx playwright test --config playwright.safari.config.js --headed  tests/ClientApp.spec.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.10.1",
+    "allure-playwright": "^3.4.3"
+  }
+}
